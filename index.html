@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Faith!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&family=Share+Tech+Mono&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="https://i.postimg.cc/sX06c583/IMG-20250904-002551.jpg" type="image/jpeg">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: #f0f0f0;
+            overflow-x: hidden;
+            position: relative;
+            padding: 20px;
+        }
+        
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        header {
+            padding: 2rem 0;
+            background: rgba(16, 20, 31, 0.85);
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(101, 119, 190, 0.3);
+            box-shadow: 0 8px 32px rgba(0, 4, 40, 0.5);
+        }
+        
+        .profile-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+        
+        .profile-img {
+            width: 220px;
+            height: 220px;
+            border-radius: 12px;
+            object-fit: cover;
+            border: 3px solid #6577be;
+            box-shadow: 0 0 25px rgba(101, 119, 190, 0.6);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .profile-img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 35px rgba(101, 119, 190, 0.8);
+        }
+        
+        h1 {
+            font-family: 'Exo 2', sans-serif;
+            font-size: 4rem;
+            margin: 1.5rem 0 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 15px rgba(101, 119, 190, 0.7);
+            background: linear-gradient(to right, #9cb3e6, #6577be, #4a5ca9);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .subtitle {
+            font-family: 'Exo 2', sans-serif;
+            font-size: 1.8rem;
+            letter-spacing: 1px;
+            margin-bottom: 1rem;
+            color: #9cb3e6;
+        }
+        
+        .tagline {
+            font-style: italic;
+            color: #a9c7e6;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+        
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+        
+        @media (max-width: 900px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .card {
+            background: rgba(16, 20, 31, 0.85);
+            border-radius: 15px;
+            padding: 2.5rem;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(101, 119, 190, 0.3);
+            box-shadow: 0 8px 32px rgba(0, 4, 40, 0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(0, 4, 40, 0.6);
+        }
+        
+        .card-title {
+            font-family: 'Exo 2', sans-serif;
+            font-size: 2.2rem;
+            margin-bottom: 1.5rem;
+            color: #9cb3e6;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .card-content {
+            font-size: 1.2rem;
+            line-height: 1.7;
+            color: #d6e0f0;
+            flex-grow: 1;
+        }
+        
+        .card-content p {
+            margin-bottom: 1.2rem;
+        }
+        
+        .accent {
+            color: #9cb3e6;
+            font-weight: bold;
+        }
+        
+        .tech-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 2rem;
+            justify-content: center;
+        }
+        
+        .tech-pill {
+            background: rgba(101, 119, 190, 0.2);
+            border: 1px solid rgba(101, 119, 190, 0.4);
+            border-radius: 50px;
+            padding: 0.7rem 1.5rem;
+            font-family: 'Share Tech Mono', monospace;
+            font-size: 1rem;
+            color: #9cb3e6;
+            transition: all 0.3s ease;
+        }
+        
+        .tech-pill:hover {
+            background: rgba(101, 119, 190, 0.4);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 4, 40, 0.4);
+        }
+        
+        .blessing-section {
+            background: rgba(16, 20, 31, 0.85);
+            border-radius: 15px;
+            padding: 3rem;
+            margin: 3rem 0;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(101, 119, 190, 0.3);
+            box-shadow: 0 8px 32px rgba(0, 4, 40, 0.5);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .blessing-section::before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(101, 119, 190, 0.1) 0%, rgba(101, 119, 190, 0) 70%);
+            z-index: -1;
+        }
+        
+        .blessing-title {
+            font-family: 'Exo 2', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: #9cb3e6;
+        }
+        
+        .blessing-content {
+            font-size: 1.4rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+            font-style: italic;
+            position: relative;
+            padding: 0 2rem;
+            text-align: center;
+        }
+        
+        .blessing-content::before, .blessing-content::after {
+            content: """;
+            font-size: 3rem;
+            color: #9cb3e6;
+            position: absolute;
+        }
+        
+        .blessing-content::before {
+            top: -20px;
+            left: -10px;
+        }
+        
+        .blessing-content::after {
+            bottom: -40px;
+            right: -10px;
+        }
+        
+        .signature {
+            font-family: 'Exo 2', sans-serif;
+            font-size: 1.8rem;
+            color: #9cb3e6;
+            margin-top: 2rem;
+            text-align: right;
+        }
+        
+        .data-viz {
+            width: 100%;
+            height: 200px;
+            margin: 2rem 0;
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            background: rgba(16, 20, 31, 0.7);
+            border: 1px solid rgba(101, 119, 190, 0.3);
+        }
+        
+        .viz-bar {
+            position: absolute;
+            bottom: 0;
+            width: 30px;
+            background: linear-gradient(to top, #4a5ca9, #6577be, #9cb3e6);
+            border-radius: 5px 5px 0 0;
+            transition: height 1.5s ease;
+        }
+        
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background-color: #9cb3e6;
+            border-radius: 50%;
+            animation: confetti-fall 5s linear infinite;
+            z-index: 1;
+        }
+        
+        @keyframes confetti-fall {
+            0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+        }
+        
+        footer {
+            margin-top: 3rem;
+            padding: 2rem;
+            font-size: 1.1rem;
+            background: rgba(16, 20, 31, 0.85);
+            border-radius: 15px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(101, 119, 190, 0.3);
+        }
+        
+        .footer-text {
+            color: #a9c7e6;
+            margin-bottom: 1rem;
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2.8rem; }
+            .subtitle { font-size: 1.5rem; }
+            .content-grid { gap: 1.5rem; }
+            .card { padding: 1.8rem; }
+            .card-title { font-size: 1.8rem; }
+            .blessing-content { font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Confetti for celebration effect -->
+    <div class="confetti-container"></div>
+    
+    <div class="container">
+        <header>
+            <div class="profile-container">
+                <img src="https://i.postimg.cc/sX06c583/IMG-20250904-002551.jpg" alt="Faith" class="profile-img">
+                <h1>Happy Birthday Faith!</h1>
+                <div class="subtitle">Data Scientist & Academic Savior</div>
+                <div class="tagline">"Saving academic lives since day one"</div>
+            </div>
+        </header>
+        
+        <div class="content-grid">
+            <div class="card">
+                <h2 class="card-title">
+                    <i class="fas fa-graduation-cap"></i>
+                    Academic Appreciation
+                </h2>
+                <div class="card-content">
+                    <p>Faith, where would we be without your meticulously organized notes and your willingness to always help?</p>
+                    <p>You've been the <span class="accent">academic plug</span> for so many of us, generously sharing your knowledge and resources when we needed them most.</p>
+                    <p>You're truly <span class="accent">"doing the Lord's work"</span> in the Data Science program, and we're all incredibly grateful for your brilliance and generosity.</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2 class="card-title">
+                    <i class="fas fa-code"></i>
+                    Tech Space Tribute
+                </h2>
+                <div class="card-content">
+                    <p>As fellow tech enthusiasts, we both know that a simple birthday card just wouldn't cut it!</p>
+                    <p>How could I possibly celebrate your birthday without creating something that combines our shared passion for technology and data?</p>
+                    <p>This website is a tribute to your skills and a demonstration of what we're learning to do. After all, we speak in code almost as much as we speak in words!</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2 class="card-title">
+                    <i class="fas fa-heart"></i>
+                    Friendship
+                </h2>
+                <div class="card-content">
+                    <p>I'm incredibly proud to be your friend and to have the opportunity to learn alongside you.</p>
+                    <p>Your dedication to your studies, your willingness to help others, and your brilliant mind inspire everyone around you.</p>
+                    <p>Thank you for being an amazing coursemate and an even better friend. The Data Science course wouldn't be the same without you!</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2 class="card-title">
+                    <i class="fas fa-rocket"></i>
+                    Future Founder
+                </h2>
+                <div class="card-content">
+                    <p>As you continue to grow in your journey as a Data Engineer and potential founder, I know you'll achieve incredible things.</p>
+                    <p>Your ability to understand complex systems and find elegant solutions positions you perfectly for entrepreneurship in the tech space.</p>
+                    <p>May you build innovative solutions that change the world and make a significant impact in the data industry!</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="data-viz" id="dataViz">
+            <!-- Data visualization bars will be generated by JavaScript -->
+        </div>
+        
+        <div class="blessing-section">
+            <h2 class="blessing-title">Birthday Blessing</h2>
+            <p class="blessing-content">May your queries always return accurate results, your models achieve high precision, and your data pipelines flow smoothly. As you embark on your journey as a Data Engineer and potential founder, may you transform raw data into wisdom, challenges into opportunities, and ideas into impactful solutions. Happy Birthday to the brilliant mind who helps us all debug our academic journeys!</p>
+            
+            <div class="tech-container">
+                <div class="tech-pill">Python</div>
+                <div class="tech-pill">SQL</div>
+                <div class="tech-pill">R</div>
+                <div class="tech-pill">Machine Learning</div>
+                <div class="tech-pill">Data Visualization</div>
+                <div class="tech-pill">Big Data</div>
+                <div class="tech-pill">AI</div>
+                <div class="tech-pill">TensorFlow</div>
+            </div>
+            
+            <p class="signature">- Your proud friend and coursemate<br>~Alexander</p>
+        </div>
+        
+        <footer>
+            <p class="footer-text">Coded with ❤️ for Faith's Birthday</p>
+            <p class="footer-text">Because a simple card would have been too bland for our tech space!</p>
+        </footer>
+    </div>
+
+    <script>
+        // Create confetti effect
+        document.addEventListener('DOMContentLoaded', function() {
+            const confettiContainer = document.querySelector('.confetti-container');
+            const colors = ['#9cb3e6', '#6577be', '#4a5ca9', '#a9c7e6', '#7e9dbb', '#6b8cce'];
+            
+            for (let i = 0; i < 150; i++) {
+                const confetti = document.createElement('div');
+                confetti.className = 'confetti';
+                confetti.style.left = Math.random() * 100 + 'vw';
+                confetti.style.animationDelay = Math.random() * 5 + 's';
+                confetti.style.animationDuration = (Math.random() * 3 + 3) + 's';
+                confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.width = (Math.random() * 10 + 5) + 'px';
+                confetti.style.height = confetti.style.width;
+                confettiContainer.appendChild(confetti);
+            }
+            
+            // Create data visualization
+            const dataViz = document.getElementById('dataViz');
+            const barWidth = 40;
+            const gap = 20;
+            const barCount = Math.floor(dataViz.offsetWidth / (barWidth + gap));
+            
+            for (let i = 0; i < barCount; i++) {
+                const bar = document.createElement('div');
+                bar.className = 'viz-bar';
+                bar.style.left = (i * (barWidth + gap)) + 'px';
+                bar.style.width = barWidth + 'px';
+                
+                // Random height between 20% and 90%
+                const randomHeight = Math.floor(Math.random() * 70) + 20;
+                bar.style.height = '0%';
+                
+                dataViz.appendChild(bar);
+                
+                // Animate the bars after a delay
+                setTimeout(() => {
+                    bar.style.height = randomHeight + '%';
+                }, i * 100);
+            }
+            
+            // Add interactive tech pills
+            const techPills = document.querySelectorAll('.tech-pill');
+            techPills.forEach(pill => {
+                pill.addEventListener('click', function() {
+                    this.style.transform = 'scale(1.1)';
+                    this.style.boxShadow = '0 0 15px rgba(101, 119, 190, 0.6)';
+                    setTimeout(() => {
+                        this.style.transform = '';
+                        this.style.boxShadow = '';
+                    }, 300);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
